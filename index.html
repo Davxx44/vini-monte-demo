@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vini Monte — Pizzeria &amp; cuisine méditerranéenne · 167 avenue de Clichy, Paris 17e</title>
+<meta name="description" content="Vini Monte, restaurant méditerranéen et pizzeria au 167 avenue de Clichy (Paris 17e). Pizzas, plats du soleil et vins. Événements et privatisation possibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--soleil:#f6c945;--olive:#4a5a28;--olive2:#35411b;--terre:#d4673a;--creme:#fbf4e2;--vin:#5a1a2b;--encre:#1f1b14}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--creme);color:var(--encre);line-height:1.6;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:auto}
+.is{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+header{position:sticky;top:0;z-index:50;background:var(--creme)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-family:"Instrument Serif";font-size:2rem;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--terre);display:inline-block}
+nav{display:flex;gap:6px;align-items:center;font-weight:500;font-size:.94rem}
+nav a{text-decoration:none;padding:8px 16px;border-radius:99px}nav a:hover{background:var(--soleil)}
+.btn{display:inline-block;padding:14px 28px;border-radius:99px;background:var(--vin);color:#fff;text-decoration:none;font-weight:700;transition:.2s;border:2px solid var(--vin);white-space:nowrap;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:var(--terre);border-color:var(--terre);transform:rotate(-1.5deg) scale(1.03)}
+.btn.o{background:transparent;color:var(--vin)}.btn.o:hover{color:#fff}
+nav .btn{padding:10px 22px}
+/* hero */
+.hero{padding:30px 0 80px;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero .tag{display:inline-block;background:var(--soleil);padding:5px 16px;border-radius:99px;font-weight:700;font-size:.84rem;letter-spacing:.04em}
+.hero h1{font-family:"Instrument Serif";font-weight:400;font-size:clamp(4.6rem,12vw,10.5rem);line-height:.84;letter-spacing:-.02em;margin:18px 0 18px}
+.hero h1 em{color:var(--terre)}
+.hero p.l{max-width:470px;font-size:1.15rem}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.blob{position:relative;aspect-ratio:1;max-width:520px;margin-left:auto;width:100%}
+.blob .m{position:absolute;inset:0;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;overflow:hidden;animation:morph 14s ease-in-out infinite;border:5px solid var(--encre)}
+.blob img{width:100%;height:100%;object-fit:cover}
+@keyframes morph{50%{border-radius:42% 58% 45% 55%/58% 44% 56% 42%}}
+.blob .badge{position:absolute;left:-26px;bottom:20px;width:128px;height:128px;border-radius:50%;background:var(--soleil);border:3px solid var(--encre);display:grid;place-items:center;text-align:center;font-family:"Instrument Serif";font-size:1.15rem;line-height:1;transform:rotate(-10deg);padding:10px;z-index:2}
+.blob .badge b{display:block;font-size:2rem;font-weight:400}
+.sun{position:absolute;right:-10px;top:-14px;width:96px;height:96px;border-radius:50%;background:var(--terre);z-index:-1}
+/* band */
+.band{background:var(--olive);color:var(--creme);padding:16px 0;overflow:hidden;white-space:nowrap}
+.band div{display:inline-block;animation:mq 30s linear infinite;font-family:"Instrument Serif";font-style:italic;font-size:1.9rem}
+.band span{margin:0 24px}.band span:nth-child(even){color:var(--soleil)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+h2{font-family:"Instrument Serif";font-weight:400;font-size:clamp(2.8rem,6vw,5rem);line-height:.95;letter-spacing:-.01em}
+h2 em{color:var(--terre)}
+/* envies */
+.envies{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4vw 24px;margin:0 -4vw;scrollbar-width:thin}
+.env{flex:0 0 min(380px,82vw);scroll-snap-align:start;border-radius:28px;overflow:hidden;position:relative;aspect-ratio:3/4;color:#fff;border:3px solid var(--encre)}
+.env img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.env:hover img{transform:scale(1.07)}
+.env div{position:absolute;inset:auto 0 0 0;padding:90px 24px 24px;background:linear-gradient(transparent,rgba(20,15,5,.88))}
+.env h3{font-family:"Instrument Serif";font-weight:400;font-size:2.3rem;line-height:1}
+.env p{font-size:.92rem;opacity:.9}
+.env .n{position:absolute;top:16px;left:16px;background:var(--soleil);color:var(--encre);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;z-index:2}
+.hint{font-size:.84rem;opacity:.65}
+/* fête */
+.fete{background:var(--vin);color:var(--creme)}
+.fete .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.fete h2 em{color:var(--soleil)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 8px}
+.chips button{font:inherit;font-weight:500;background:transparent;color:var(--creme);border:2px solid rgba(251,244,226,.45);padding:9px 20px;border-radius:99px;cursor:pointer;transition:.2s}
+.chips button.on,.chips button:hover{background:var(--soleil);border-color:var(--soleil);color:var(--encre)}
+.pq{background:var(--creme);color:var(--encre);border-radius:28px;padding:34px;border:3px solid var(--soleil)}
+.pq h3{font-family:"Instrument Serif";font-weight:400;font-size:2.2rem;line-height:1;color:var(--vin)}
+.pq .gn{font-family:"Instrument Serif";font-size:4.4rem;line-height:1;color:var(--terre)}
+input[type=range]{width:100%;accent-color:var(--terre);margin:6px 0 4px}
+.pq p{margin:8px 0}
+.pq .s{font-size:.82rem;opacity:.68}
+.pq .btn{margin-top:14px}
+/* infos */
+.inf{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.ficha{background:#fff;border:3px solid var(--encre);border-radius:28px;padding:34px;box-shadow:8px 8px 0 var(--soleil)}
+.ficha h3{font-family:"Instrument Serif";font-weight:400;font-size:1.8rem;color:var(--olive);margin:18px 0 2px}.ficha h3:first-child{margin-top:0}
+.warn{background:var(--soleil);border-radius:14px;padding:10px 14px;font-size:.88rem;margin-top:10px}
+.mapa{border:3px solid var(--encre);border-radius:28px;overflow:hidden;min-height:420px}.mapa iframe{width:100%;height:100%;min-height:420px;border:0}
+footer{background:var(--olive2);color:var(--creme);padding:28px 0 34px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mcta{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav a:not(.btn){display:none}nav .btn{padding:8px 16px;font-size:.88rem}
+ .hero .wrap,.fete .wrap,.inf{grid-template-columns:1fr}
+ .blob{max-width:340px;margin:10px auto 0}.blob .badge{left:-6px;width:100px;height:100px;font-size:.95rem}.blob .badge b{font-size:1.6rem}
+ section{padding:62px 0}
+ .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--creme);padding:10px;gap:10px;border-top:3px solid var(--encre)}.mcta .btn{flex:1;text-align:center;padding:12px}
+ footer{padding-bottom:84px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#"><i></i>Vini Monte</a>
+<nav><a href="#envies">Nos envies</a><a href="#fete">Événements</a><a href="#infos">Infos</a><a class="btn" href="tel:+33142282701">Réserver</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="tag">Pizzeria · Méditerranée · Paris 17e</span>
+  <h1>Vini <em>Monte</em></h1>
+  <p class="l">Des pizzas, des assiettes méditerranéennes et un bon verre, avenue de Clichy. Une adresse de quartier pour se retrouver autour d’une table.</p>
+  <div class="ctas"><a class="btn" href="tel:+33142282701">Réserver : 01 42 28 27 01</a><a class="btn o" href="#envies">Nos envies</a></div>
+ </div>
+ <div class="blob"><span class="sun"></span><div class="m"><img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=1000&q=75&auto=format&fit=crop" alt="Pizza aux feuilles vertes et fromage frais" fetchpriority="high"></div>
+  <div class="badge"><span><b>Pizza</b>&amp; vini</span></div></div>
+</div></div>
+<div class="band"><div><span>Pizza</span><span>Méditerranée</span><span>Vini</span><span>Événements</span><span>Avenue de Clichy</span><span>Pizza</span><span>Méditerranée</span><span>Vini</span><span>Événements</span><span>Avenue de Clichy</span><span>Pizza</span><span>Méditerranée</span><span>Vini</span><span>Événements</span><span>Avenue de Clichy</span><span>Pizza</span><span>Méditerranée</span><span>Vini</span><span>Événements</span><span>Avenue de Clichy</span></div></div>
+
+<section id="envies"><div class="wrap">
+ <div class="rv"><h2>Qu’est-ce qui vous <em>ferait plaisir</em> ?</h2><p style="max-width:520px;margin-top:12px">Trois envies, une seule adresse. Faites défiler pour voir.</p></div>
+</div>
+<div class="wrap"><div class="envies rv">
+ <div class="env"><span class="n">1</span><img loading="lazy" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=75&auto=format&fit=crop" alt="Pizza en parts"><div><h3>Une pizza</h3><p>La pizzeria de la maison, à partager ou pour soi.</p></div></div>
+ <div class="env"><span class="n">2</span><img loading="lazy" src="https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=75&auto=format&fit=crop" alt="Bol coloré aux légumes frais"><div><h3>Du soleil dans l’assiette</h3><p>Une cuisine méditerranéenne fraîche et colorée.</p></div></div>
+ <div class="env"><span class="n">3</span><img loading="lazy" src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=75&auto=format&fit=crop" alt="Verre de vin face à un vignoble"><div><h3>Un verre de vin</h3><p>Pour trinquer entre amis.</p></div></div>
+ <div class="env"><span class="n">4</span><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=75&auto=format&fit=crop" alt="Salle lumineuse de restaurant"><div><h3>Une table entre amis</h3><p>Pour un déjeuner, un dîner ou un moment à partager.</p></div></div>
+</div><p class="hint">Photos d’illustration (Unsplash). La carte est à demander au restaurant.</p></div>
+</section>
+
+<section class="fete" id="fete"><div class="wrap">
+ <div class="rv">
+  <h2>Une fête ? <em>On vous reçoit.</em></h2>
+  <p style="margin-top:14px;max-width:480px">Vini Monte est référencé pour les événements et les privatisations. Choisissez l’occasion et dites-nous combien vous serez.</p>
+  <div class="chips" id="occ"><button class="on">Anniversaire</button><button>Afterwork</button><button>Repas d’équipe</button><button>Retrouvailles</button></div>
+ </div>
+ <div class="pq rv">
+  <h3 id="ot">Un anniversaire à Vini Monte</h3>
+  <div class="gn"><span id="n">12</span> <span style="font-size:1.4rem">personnes</span></div>
+  <input type="range" id="r" min="2" max="60" value="12" aria-label="Nombre de personnes">
+  <p id="ox">Pizzas à partager, plats méditerranéens et un verre à lever.</p>
+  <p class="s">Simulation indicative : disponibilités, capacité et conditions de privatisation à confirmer directement avec le restaurant.</p>
+  <a class="btn" id="mail" href="#">Demander par e-mail</a>
+ </div>
+</div></section>
+
+<section id="infos" style="padding-top:70px"><div class="wrap">
+ <div class="rv"><h2>Venez <em>nous voir</em></h2></div>
+ <div class="inf">
+  <div class="ficha rv">
+   <h3>Adresse</h3><p>167 avenue de Clichy<br>75017 Paris</p>
+   <h3>Horaires*</h3>
+   <p>Lundi – vendredi : 8h30 – 1h<br>Samedi – dimanche : 9h – 2h</p>
+   <div class="warn">*À confirmer : horaires relevés sur un site d’événements, alors qu’un avis récent indique une ouverture plus tardive. Nous consulter avant de venir.</div>
+   <h3>Réservation</h3><p><a href="tel:+33142282701">+33 1 42 28 27 01</a><br><a href="mailto:vinimonteparis@gmail.com">vinimonteparis@gmail.com</a><br><a href="https://vini-monte-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Page de réservation →</a></p>
+  </div>
+  <div class="mapa rv"><iframe loading="lazy" title="Plan d’accès Vini Monte" src="https://www.google.com/maps?q=167+avenue+de+Clichy,+75017+Paris&output=embed"></iframe></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span><b>Vini Monte</b> · 167 avenue de Clichy, 75017 Paris</span><span>Site de démonstration non officiel · Démo réalisée par David Oliver</span></div></footer>
+<div class="mcta"><a class="btn o" href="https://www.google.com/maps?q=167+avenue+de+Clichy,+75017+Paris" target="_blank" rel="noopener">Itinéraire</a><a class="btn" href="tel:+33142282701">Appeler</a></div>
+<script>
+const O={'Anniversaire':['Un anniversaire à Vini Monte','Pizzas à partager, plats méditerranéens et un verre à lever.'],'Afterwork':['Un afterwork à Vini Monte','Un verre après le travail, avec quelque chose à grignoter.'],'Repas d’équipe':['Un repas d’équipe à Vini Monte','Une grande tablée pour réunir toute l’équipe.'],'Retrouvailles':['Des retrouvailles à Vini Monte','Pour rattraper le temps perdu autour d’une table.']};
+let cur='Anniversaire';const r=document.getElementById('r');
+function up(){document.getElementById('n').textContent=r.value;document.getElementById('ot').textContent=O[cur][0];document.getElementById('ox').textContent=O[cur][1];
+ document.getElementById('mail').href='mailto:vinimonteparis@gmail.com?subject='+encodeURIComponent('Demande : '+cur.toLowerCase())+'&body='+encodeURIComponent('Bonjour, nous souhaiterions organiser : '+cur.toLowerCase()+' pour environ '+r.value+' personnes. Pouvez-vous nous indiquer vos disponibilités et conditions ? Merci.')}
+r.oninput=up;document.getElementById('occ').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#occ button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cur=b.textContent;up()};up();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -1,2 +1,5 @@
-# vini-monte-demo
-Démo de site web — Vini Monte, pizzeria et cuisine méditerranéenne, 167 avenue de Clichy, Paris 17e (démo non officielle par David Oliver)
+# Vini Monte — demo
+
+Demo de sitio web para Vini Monte (pizzeria et cuisine méditerranéenne, 167 avenue de Clichy, Paris 17e). Sitio estático servido por GitHub Pages.
+
+Site de démonstration non officiel, réalisé par David Oliver. Photos : Unsplash.
